@@ -13,6 +13,6 @@
 
 - **官方网站**：[https://www.baifenkao.com](https://www.baifenkao.com)
 - **帮助中心**：[https://docs.baifenkao.com](https://docs.baifenkao.com)
-- **开放平台文档**：[https://docs.baifenkao.com/open-platform/](https://docs.baifenkao.com/open-platform/)
+- **开放平台文档**：[https://docs.baifenkao.com/open-platform/overview.html](https://docs.baifenkao.com/open-platform/overview.html)
 - **AI 助手（MCP）文档**：[https://docs.baifenkao.com/ai/connect.html](https://docs.baifenkao.com/ai/connect.html)
 - **联系邮箱**：admin@shcheking.com
